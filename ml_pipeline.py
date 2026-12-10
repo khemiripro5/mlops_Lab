@@ -11,7 +11,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
 # Load Iris dataset
-data = pd.read_csv('https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv')
+data = pd.read_csv('iris_v2.csv')
 
 # Display the first few rows
 print(data.head())
